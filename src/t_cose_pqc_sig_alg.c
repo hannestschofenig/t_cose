@@ -28,15 +28,15 @@ static const struct t_cose_pqc_alg pqc_algs[] = {
       OQS_SIG_falcon_1024_length_public_key,
       OQS_SIG_falcon_1024_length_secret_key },
     { T_COSE_ALGORITHM_SLH_DSA_SHA2_128S, "SLH-DSA-SHA2-128s",
-      OQS_SIG_alg_sphincs_sha2_128s_simple,
-      OQS_SIG_sphincs_sha2_128s_simple_length_signature,
-      OQS_SIG_sphincs_sha2_128s_simple_length_public_key,
-      OQS_SIG_sphincs_sha2_128s_simple_length_secret_key },
+      OQS_SIG_alg_slh_dsa_pure_sha2_128s,
+      OQS_SIG_slh_dsa_pure_sha2_128s_length_signature,
+      OQS_SIG_slh_dsa_pure_sha2_128s_length_public_key,
+      OQS_SIG_slh_dsa_pure_sha2_128s_length_secret_key },
     { T_COSE_ALGORITHM_SLH_DSA_SHAKE_128S, "SLH-DSA-SHAKE-128s",
-      OQS_SIG_alg_sphincs_shake_128s_simple,
-      OQS_SIG_sphincs_shake_128s_simple_length_signature,
-      OQS_SIG_sphincs_shake_128s_simple_length_public_key,
-      OQS_SIG_sphincs_shake_128s_simple_length_secret_key },
+      OQS_SIG_alg_slh_dsa_pure_shake_128s,
+      OQS_SIG_slh_dsa_pure_shake_128s_length_signature,
+      OQS_SIG_slh_dsa_pure_shake_128s_length_public_key,
+      OQS_SIG_slh_dsa_pure_shake_128s_length_secret_key },
 };
 
 const struct t_cose_pqc_alg *t_cose_get_pqc_algs(size_t *count)
