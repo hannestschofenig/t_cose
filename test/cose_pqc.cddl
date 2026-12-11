@@ -27,8 +27,8 @@ key_type = 7             ; AKP (Algorithm Key Pair)
 ; -51  ; SLH-DSA-SHA2-128s
 ; -52  ; SLH-DSA-SHAKE-128s
 ; -53  ; SLH-DSA-SHA2-128f
-; -54  ; FN-DSA-512
-; -55  ; FN-DSA-1024
+; -59  ; FN-DSA-512
+; -60  ; FN-DSA-1024
 alg_id = int
 
 COSE_Sign1 = [

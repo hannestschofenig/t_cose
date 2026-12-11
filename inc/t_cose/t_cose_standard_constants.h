@@ -277,7 +277,7 @@
  *
  * Defined in draft-ietf-cose-falcon
  */
-#define T_COSE_ALGORITHM_FN_DSA_512 -54
+#define T_COSE_ALGORITHM_FN_DSA_512 -59
 
 /**
  * \def COSE_ALGORITHM_FN_DSA_1024
@@ -286,7 +286,7 @@
  *
  * Defined in draft-ietf-cose-falcon
  */
-#define T_COSE_ALGORITHM_FN_DSA_1024 -55
+#define T_COSE_ALGORITHM_FN_DSA_1024 -60
 
 /**
  * \def COSE_ALGORITHM_ES384
