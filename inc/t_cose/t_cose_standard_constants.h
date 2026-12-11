@@ -250,7 +250,7 @@
  *
  * Defined in draft-ietf-cose-sphincs-plus
  */
-#define T_COSE_ALGORITHM_SLH_DSA_SHA2_128S -51
+#define T_COSE_ALGORITHM_SLH_DSA_SHA2_128S -61
 
 /**
  * \def COSE_ALGORITHM_SLH_DSA_SHAKE_128S
@@ -259,16 +259,7 @@
  *
  * Defined in draft-ietf-cose-sphincs-plus
  */
-#define T_COSE_ALGORITHM_SLH_DSA_SHAKE_128S -52
-
-/**
- * \def COSE_ALGORITHM_SLH_DSA_SHA2_128F
- *
- * \brief CBOR Object Signing Algorithm for SLH-DSA-SHA2-128f.
- *
- * Defined in draft-ietf-cose-sphincs-plus
- */
-#define T_COSE_ALGORITHM_SLH_DSA_SHA2_128F -53
+#define T_COSE_ALGORITHM_SLH_DSA_SHAKE_128S -62
 
 /**
  * \def COSE_ALGORITHM_FN_DSA_512

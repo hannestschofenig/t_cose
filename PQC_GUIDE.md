@@ -76,14 +76,6 @@ echo "hello" > payload.txt
 
 ./build/t_cose_pqc_sig_verify pub.bin signed.bin
 
-## SLH-DSA-SHA2-128f EXAMPLE
-
-./build/gen_pqc_sig_keys SLH-DSA-SHA2-128f my-key-id pub.bin priv.bin
-
-./build/t_cose_pqc_sig_sign priv.bin payload.txt signed.bin
-
-./build/t_cose_pqc_sig_verify pub.bin signed.bin
-
 ## Inspect COSE/CBOR
 
 ```

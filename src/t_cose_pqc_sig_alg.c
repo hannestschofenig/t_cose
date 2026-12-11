@@ -37,11 +37,6 @@ static const struct t_cose_pqc_alg pqc_algs[] = {
       OQS_SIG_sphincs_shake_128s_simple_length_signature,
       OQS_SIG_sphincs_shake_128s_simple_length_public_key,
       OQS_SIG_sphincs_shake_128s_simple_length_secret_key },
-    { T_COSE_ALGORITHM_SLH_DSA_SHA2_128F, "SLH-DSA-SHA2-128f",
-      OQS_SIG_alg_sphincs_sha2_128f_simple,
-      OQS_SIG_sphincs_sha2_128f_simple_length_signature,
-      OQS_SIG_sphincs_sha2_128f_simple_length_public_key,
-      OQS_SIG_sphincs_sha2_128f_simple_length_secret_key },
 };
 
 const struct t_cose_pqc_alg *t_cose_get_pqc_algs(size_t *count)

@@ -27,7 +27,6 @@ algorithms=(
   FN-DSA-1024
   SLH-DSA-SHA2-128s
   SLH-DSA-SHAKE-128s
-  SLH-DSA-SHA2-128f
 )
 
 for alg in "${algorithms[@]}"; do
